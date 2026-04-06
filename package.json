@@ -1,0 +1,23 @@
+{
+  "name": "mcp-knowledge",
+  "version": "0.1.0",
+  "description": "Knowledge Base MCP server — Bella's long-term memory and proactive intelligence layer",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-knowledge": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
